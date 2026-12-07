@@ -353,12 +353,12 @@ const DETAILS = {
   pro: [
     { title: 'Todo lo del plan Gratis', items: CORE },
     { title: 'Todo lo del plan Básico', items: BASIC },
-    { title: 'Además, con Pro', items: [['Música Off de mejor calidad', 'Música de respaldo de mejor calidad y más variada.'], ['Audios comerciales', quota(15, 210, ', con mejor calidad')], ['Videos para redes', quota(15, 210, ', con mejor calidad')], ['Jingles', quota(4, 56, ', hechos a la medida de tu negocio')], ['Videos profesionales', '2 al mes. Se renuevan cada mes, también en el plan anual.']] },
+    { title: 'Además, con Pro', items: [['Música Off de mejor calidad', 'Música de respaldo de mejor calidad y más variada.'], ['Audios comerciales', quota(15, 210, ', con mejor calidad')], ['Videos para redes', quota(15, 210, ', con mejor calidad')], ['Jingles', quota(4, 56, ', hechos a la medida de tu negocio')], ['Videos profesionales', '1 al mes. Se renuevan cada mes, también en el plan anual.']] },
   ],
   premium: [
     { title: 'Todo lo del plan Gratis', items: CORE },
     { title: 'Todo lo de Básico y Pro', items: [...BASIC, ['Música Off de mejor calidad', 'Música de respaldo de mejor calidad y más variada.']] },
-    { title: 'Además, con Premium', items: [['Música Off en la mejor calidad', 'La música de respaldo con la mejor calidad de audio y la mayor variedad.'], ['Audios comerciales', quota(25, 350, ', en la mejor calidad')], ['Videos para redes', quota(25, 350, ', en la mejor calidad')], ['Jingles', quota(6, 84, ', en la mejor calidad')], ['Videos profesionales', '4 al mes. Se renuevan cada mes, también en el plan anual.']] },
+    { title: 'Además, con Premium', items: [['Música Off en la mejor calidad', 'La música de respaldo con la mejor calidad de audio y la mayor variedad.'], ['Audios comerciales', quota(25, 350, ', en la mejor calidad')], ['Videos para redes', quota(25, 350, ', en la mejor calidad')], ['Jingles', quota(6, 84, ', en la mejor calidad')], ['Videos profesionales', '2 al mes. Se renuevan cada mes, también en el plan anual.']] },
   ],
 };
 
